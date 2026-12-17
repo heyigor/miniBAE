@@ -1,6 +1,8 @@
 ### Twang!
 Today, with permission from Beatnik, Inc, I am releasing a code base, loved and hated by millions. It has probably been in a device in your pocket. We call it miniBAE, short for mini Beatnik Audio Engine.
 
+[https://github.com/heyigor/miniBAE](https://github.com/heyigor/miniBAE)
+
 First, let me apologize. Set your wayback machine to the year 2000. Nokia, the king of mobile phones, and their default Ringtone. [en.wikipedia.org/wiki/Nokia_tune](http://en.wikipedia.org/wiki/Nokia_tune)
 
 The Ringtone heard around the world. My fault. Not that its bad, but after a billion phones and countless trillion plays, maximum exposure has a new limit. The code being released today was responsible for enabling that audio meme to a wide audience.
